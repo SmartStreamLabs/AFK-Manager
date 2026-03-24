@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "anti_afk",
+  "version": "${version}",
+  "name": "Anti AFK",
+  "description": "Kick AFK players, Stop being AFK!",
+  "authors": [
+    "SmartStreamLabs"
+  ],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "icon": "assets/anti_afk/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "team.smartstreamlabs.antiafk.AntiAfkMod"
+    ]
+  },
+  "mixins": [
+    "anti_afk.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": ">=0.116.9+1.21.1"
+  }
+}
